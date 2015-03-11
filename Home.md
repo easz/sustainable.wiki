@@ -1,1 +1,1 @@
-Welcome to the sustainable wiki!
+# Sustainable Ski Touring
