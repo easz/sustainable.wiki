@@ -1,4 +1,4 @@
-### Sustainable Ski Touring
+### Sustainable Mountain Sport
  * [[Travel with Public Transportation]]
  * Carpooling , car sharing
  * DIY, Repair, second-hand, sharing, recycle
