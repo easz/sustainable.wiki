@@ -6,7 +6,8 @@
  * community support
  * spread the word and help with the project
 
-
+Tours:
+ * http://skitourenkarte.eu/
 
 Links
  * sharing http://www.fuereinebesserewelt.info/linktipps-zum-tauschen-teilen-leihen/
