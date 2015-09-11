@@ -8,6 +8,7 @@
 
 Tours:
  * http://skitourenkarte.eu/
+ * http://www.bergtour-online.de/wanderkarte/
 
 Links
  * sharing http://www.fuereinebesserewelt.info/linktipps-zum-tauschen-teilen-leihen/
