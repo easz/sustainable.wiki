@@ -3,6 +3,10 @@ Use sustainable/mapping/SKT_Public_Transportation.geojson to mark the ski tour d
 There are many ways to view and edit a geojson map, for example: 
 http://geojson.io/#id=github:easz/sustainable/blob/master/mapping/SKT_Public_Transportation.geojson&map=9/47.2904/10.9712
 
+Another mapping tool: http://umap.openstreetmap.fr/en/user/easz/
+TODO: integrate it into GitHub repository seamlessly.
+
+http://www.camptocamp.org/
 
 Further useful links:
  * http://www.alpenverein.at/portal/news/aktuelle_news/2013_12_19_skitouren-mit-oeffis.php
