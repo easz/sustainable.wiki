@@ -7,9 +7,11 @@
  * spread the word and help with the project
 
 Tours:
- * http://skitourenkarte.eu/
+ * skitour http://skitourenkarte.eu/
  * http://www.bergtour-online.de/wanderkarte/
  * http://www.camptocamp.org/
+ * climbing http://www.8a.nu/crags/Map.aspx?CountryCode=EUROPE
+ * climbing https://www.thecrag.com/climbing/germany/oberbayern
 
 Links
  * sharing http://www.fuereinebesserewelt.info/linktipps-zum-tauschen-teilen-leihen/
