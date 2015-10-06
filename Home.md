@@ -10,6 +10,7 @@ Tours:
  * skitour http://skitourenkarte.eu/
  * http://www.bergtour-online.de/wanderkarte/
  * http://www.camptocamp.org/
+ * http://www.hikr.org/map.php
  * climbing http://www.8a.nu/crags/Map.aspx?CountryCode=EUROPE
  * climbing https://www.thecrag.com/climbing/germany/oberbayern
 
