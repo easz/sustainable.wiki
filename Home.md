@@ -9,10 +9,12 @@
 Tours:
  * skitour http://skitourenkarte.eu/
  * http://www.bergtour-online.de/wanderkarte/
+ * http://www.skitourengehen.info/skitouren
  * http://www.camptocamp.org/
  * http://www.hikr.org/map.php
  * climbing http://www.8a.nu/crags/Map.aspx?CountryCode=EUROPE
  * climbing https://www.thecrag.com/climbing/germany/oberbayern
+ * climbing http://27crags.com/
 
 Links
  * sharing http://www.fuereinebesserewelt.info/linktipps-zum-tauschen-teilen-leihen/
