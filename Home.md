@@ -7,9 +7,10 @@
  * spread the word and help with the project
 
 Tours:
- * skitour http://skitourenkarte.eu/
+ * http://skitourenkarte.eu/
  * http://www.bergtour-online.de/wanderkarte/
  * http://www.skitourengehen.info/skitouren
+ * http://www.stadler-markus.de/skitouren/tourentipps.html
  * http://www.camptocamp.org/
  * http://www.hikr.org/map.php
  * climbing http://www.8a.nu/crags/Map.aspx?CountryCode=EUROPE
